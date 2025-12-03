@@ -1,0 +1,6 @@
+user_id,name,phone_number,mail_id,billing_address,created_at
+21wrcxuy-67erfn,"John Doe",9712345678,john.doe@example.com,"XX, Street Y, ABC City","2025-12-03 09:56:37"
+34kdf78s-90qwer,"Alice Smith",9876543210,alice.smith@gmail.com,"12, MG Road, Bangalore","2025-12-03 09:56:37"
+56dfgh89-qazxsw,"Priya Sharma",9001122334,priya.sharma@outlook.com,"88, Jubilee Hills, Hyderabad","2025-12-03 09:56:37"
+77tyui99-mnbvcx,"Amit Verma",9822334455,amit.verma@gmail.com,"23, Linking Road, Mumbai","2025-12-03 09:56:37"
+98sd7fgh-12lkop,"Rahul Kumar",9123456789,rahul.kumar@yahoo.com,"45, Park Street, Kolkata","2025-12-03 09:56:37"
